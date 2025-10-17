@@ -1,26 +1,28 @@
 package org.example.foyer.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import jakarta.persistence.*;
+import lombok.*;
+import lombok.experimental.FieldDefaults;
 
 import java.util.Date;
+import java.util.Set;
 
 @Entity
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE)
+@Builder
 public class Foyer {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long idFoyer;
-    private String nomFoyer;
-    private long capaciteFoyer;
+    long idFoyer;
+    String nomFoyer;
+    long capaciteFoyer;
+    @OneToOne(mappedBy="foyer")
+    Foyer foyer;
+    @OneToMany(cascade = CascadeType.ALL, mappedBy="foyer")
+    Set<Bloc> Bloc;
 }
 

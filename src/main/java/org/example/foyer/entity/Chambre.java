@@ -1,23 +1,23 @@
 package org.example.foyer.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import jakarta.persistence.*;
+import lombok.*;
+import lombok.experimental.FieldDefaults;
+import org.example.foyer.Repository.ReservationRepository;
 
 @Entity
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE)
+@Builder
 public class Chambre {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long idChambre;
-    private long numChambre;
-    private TypeChambre TypeChambre;
+    long idChambre;
+    long numChambre;
+    TypeChambre TypeChambre;
+    @OneToMany(cascade = CascadeType.ALL)
+    private Set<Reservation> Reservation;
 }
