@@ -17,8 +17,8 @@ public class Universite {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     long idUniversite;
-    String nomUniversite;
-    String adresse;
+    private String nomUniversite;
+    private String adresse;
     @OneToOne
-    Foyer foyer;
+    private Foyer foyer;
 }
