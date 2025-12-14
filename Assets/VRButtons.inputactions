@@ -1,0 +1,66 @@
+{
+    "version": 1,
+    "name": "VRButtons",
+    "maps": [
+        {
+            "name": "VR",
+            "id": "4d5c6724-c1a5-4f76-9a7b-1a96d88670e3",
+            "actions": [
+                {
+                    "name": "PlantVR",
+                    "type": "Button",
+                    "id": "d2e2947e-b59d-44ce-bac2-546f7ed05cbf",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "WaterVR",
+                    "type": "Button",
+                    "id": "13a41b25-907e-4aad-ab4c-c1f7aea095bd",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "e515015e-5afe-4334-b812-b80a6ee7ded8",
+                    "path": "<XRSimulatedController>/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PlantVR",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e0a1a8b2-f9f3-4a83-8ba2-d240d992c88b",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PlantVR",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5dd6c30e-2927-4520-b4d3-34d2b492c337",
+                    "path": "<XRSimulatedController>/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "WaterVR",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
